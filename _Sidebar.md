@@ -76,21 +76,3 @@
 
 </details>
 
-
-## 💻 Tech Blog
-<details>
-  <summary> 🐣 파덕 </summary>
-
-  - [소셜로그인 동작 과정](https://gorapaduckoo.tistory.com/43)
-  - [구글 소셜 로그인 클라이언트 등록](https://gorapaduckoo.tistory.com/47)
-  - [OpenFeign을 이용한 외부 API 호출](https://gorapaduckoo.tistory.com/48)
-  - [Mockito를 이용한 단위 테스트 작성](https://gorapaduckoo.tistory.com/41)
-  - [REST Assured를 이용한 통합 테스트 작성](https://gorapaduckoo.tistory.com/54)
-</details>
-
-<details>
-  <summary> 🐶 매니 </summary>
-
-  - [JPA 복합키와 Serializable](https://www.notion.so/JPA-Serializable-56d0e1f99bbb48548179b5e175b5ee9d?pvs=4)
-  - [암호화/복호화](https://bloom-jaborosa-cf1.notion.site/fceedff1dde146dbaa050094eb6b78e6)
-</details>
